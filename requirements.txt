@@ -1,4 +1,5 @@
-steamlit
+streamlit
 numpy
 pandas
 plotly
+
